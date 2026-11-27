@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @rdevaul
 - 👀 I’m interested in agentic engineering, high-impact innovation, and exponential thinking
-- 🌱 I’m building agentic CAD tools (yapCAD and related), the SybilClaw harness, xshell, and other agentic tools and infrastructure
+- 🌱 I’m building agentic CAD tools (yapCAD and related), xshell and xshell-gateway, and other agentic tools and infrastructure
 - 💞️ I’m looking to collaborate on the future of agentic engineering and advanced manufacturing.
 - 📫 How to reach me: @rdevaul on [LinkedIn](https://www.linkedin.com/in/rdevaul/), Telegram, [X](https://X.com/rdevaul). [@devaul](https://devaul.medium.com/) on Medium.
 
